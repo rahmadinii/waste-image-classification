@@ -1,0 +1,18 @@
+# Dataset
+DATASETS/
+DATASETS SPLIT/
+DATASETS_SPLIT/
+
+# Model hasil training
+OUTPUT_MODEL/
+
+# Notebook yang tidak digunakan
+load_plot_cnn.ipynb
+
+# File sementara Python dan Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment dan konfigurasi lokal
+.env
