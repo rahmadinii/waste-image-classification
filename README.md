@@ -39,4 +39,4 @@ local directory paths in the notebooks.
 ## Publication
 
 Research article:
-https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/12218
+https://jurnal.polibatam.ac.id/index.php/JAIC/article/view/12218/3522
